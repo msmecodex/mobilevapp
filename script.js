@@ -131,3 +131,48 @@ if (sectionNavLinks.length) {
   window.addEventListener("scroll", updateActiveOnScroll, { passive: true });
   updateActiveOnScroll();
 }
+
+// Screenshot Lightbox for platform pages
+const screenshotCards = document.querySelectorAll(".screenshot-card");
+if (screenshotCards.length) {
+  const lightbox = document.createElement("div");
+  lightbox.className = "lightbox";
+  lightbox.setAttribute("role", "dialog");
+  lightbox.setAttribute("aria-modal", "true");
+  lightbox.innerHTML = `
+    <button class="lightbox-close" aria-label="Close preview">&times;</button>
+    <div class="lightbox-inner">
+      <img src="" alt="" />
+      <div class="lightbox-caption"></div>
+    </div>
+  `;
+  document.body.appendChild(lightbox);
+
+  const lbImg = lightbox.querySelector("img");
+  const lbCap = lightbox.querySelector(".lightbox-caption");
+  const lbClose = lightbox.querySelector(".lightbox-close");
+
+  const closeLightbox = () => lightbox.classList.remove("open");
+
+  screenshotCards.forEach((card) => {
+    card.addEventListener("click", () => {
+      const img = card.querySelector("img");
+      const cap = card.querySelector(".screenshot-title");
+      if (!img) return;
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = cap ? cap.textContent : img.alt;
+      lightbox.classList.add("open");
+    });
+  });
+
+  lbClose.addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && lightbox.classList.contains("open")) {
+      closeLightbox();
+    }
+  });
+}
