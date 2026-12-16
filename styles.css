@@ -527,6 +527,84 @@ section[id] {
   margin-top: auto;
 }
 
+/* Download Section */
+.download-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.download-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.download-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  background: var(--bg-card-hover);
+}
+
+.download-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.download-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--cyan);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.download-icon.tv {
+  background: rgba(168, 85, 247, 0.14);
+  color: #c084fc;
+  border-color: rgba(168, 85, 247, 0.28);
+}
+
+.download-icon.macos {
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--emerald);
+  border-color: rgba(16, 185, 129, 0.28);
+}
+
+.download-card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.download-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.download-meta {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.download-card .btn {
+  margin-top: auto;
+  width: 100%;
+  justify-content: center;
+}
+
 /* How It Works */
 .steps-grid {
   display: grid;
@@ -817,7 +895,8 @@ section[id] {
   }
 
   .features-grid,
-  .steps-grid {
+  .steps-grid,
+  .download-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -855,7 +934,8 @@ section[id] {
 
   .features-grid,
   .steps-grid,
-  .specs-grid {
+  .specs-grid,
+  .download-grid {
     grid-template-columns: 1fr;
   }
 
