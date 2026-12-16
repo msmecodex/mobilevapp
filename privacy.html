@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Mobilev &amp; Mobilev TV</title>
+  <meta name="description" content="Privacy Policy for Mobilev (com.mobilev.sender) and Mobilev TV (com.mobilev.tv). 100% local Wi-Fi operation with zero personal data collection." />
+  <link rel="icon" type="image/png" href="playstore_assets/app_icon_512x512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="playstore_assets/app_icon_512x512.png" alt="Mobilev icon" class="brand-icon" />
+        <span>Mobilev</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#ecosystem">Apps</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="privacy.html" class="active">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-secondary btn-sm">Back to Home</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero">
+      <div class="container">
+        <div class="pill-badge">Legal Documentation</div>
+        <h1 class="hero-title" style="font-size: clamp(2rem, 3.5vw, 2.8rem); margin-bottom: 10px;">
+          Privacy Policy — Mobilev &amp; Mobilev TV
+        </h1>
+        <div class="legal-meta">
+          <span><strong>Effective Date:</strong> December 16, 2026</span>
+          <span><strong>Apps Covered:</strong> <code>com.mobilev.sender</code> &amp; <code>com.mobilev.tv</code></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="container legal-content">
+      <div class="legal-card">
+        <p>
+          <strong>Mobilev</strong> and <strong>Mobilev TV</strong> are built with privacy by design. Both apps operate exclusively on your local Wi-Fi network (LAN) and <strong>do not collect, store, or transmit any personal data to external servers</strong>.
+        </p>
+
+        <h2>1. Information We Do Not Collect</h2>
+        <p>We do <strong>not</strong> collect, sell, rent, or share:</p>
+        <ul>
+          <li>Personal identification information (name, email, phone number)</li>
+          <li>Account credentials (no sign-up or login required)</li>
+          <li>Analytics, telemetry, usage tracking, or advertising identifiers</li>
+          <li>Crash reports or device location history</li>
+          <li>Your local video files, thumbnails, or playlists on any external server</li>
+        </ul>
+
+        <h2>2. How the Apps Operate Locally</h2>
+        <ul>
+          <li><strong>Local Wi-Fi Discovery:</strong> Mobilev uses mDNS/NSD (<code>_mobilev._tcp</code>) on your local Wi-Fi network to find Mobilev TV on the same network.</li>
+          <li><strong>Direct LAN Streaming:</strong> Selected local videos are streamed directly from your phone or computer to your TV over your local Wi-Fi using a per-session authentication token (<code>X-Mobilev-Token</code>).</li>
+          <li><strong>On-Device Storage:</strong> Pairing tokens, paired TV host info, chosen desktop folder path, and recent stream bookmarks are stored strictly locally on your device using <code>SharedPreferences</code> and are never uploaded anywhere.</li>
+        </ul>
+
+        <h2>3. Permissions Used &amp; Why</h2>
+        <ul>
+          <li><strong>Local Video Access (<code>READ_MEDIA_VIDEO</code> / <code>READ_EXTERNAL_STORAGE</code>):</strong> Used only on Mobilev (Sender) to list and stream video files you choose to cast to your TV.</li>
+          <li><strong>Foreground Media Service &amp; Notifications (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>POST_NOTIFICATIONS</code>):</strong> Used only while casting is active so playback continues when the screen is locked and media controls remain accessible in the notification shade.</li>
+          <li><strong>Wi-Fi &amp; Network (<code>INTERNET</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>, <code>WAKE_LOCK</code>):</strong> Used for local Wi-Fi mDNS discovery, LAN HTTP media serving, WebSocket playback control, and preventing Wi-Fi sleep during casting.</li>
+        </ul>
+
+        <h2>4. Third-Party Streams</h2>
+        <p>
+          If you manually enter an external HTTP/HTTPS stream URL or load an M3U/M3U8 playlist, your TV or device connects directly to that third-party stream URL. Those third-party servers are governed by their own privacy policies.
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>
+          The Apps do not collect personal information from anyone, including children under the age of 13.
+        </p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.
+        </p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact:</p>
+        <ul>
+          <li><strong>Website:</strong> <a href="https://msmecodex.github.io/mobilev/">https://msmecodex.github.io/mobilev/</a></li>
+          <li><strong>Repository:</strong> <a href="https://github.com/msmecodex/mobilev" target="_blank" rel="noopener noreferrer">https://github.com/msmecodex/mobilev</a></li>
+          <li><strong>Support Email:</strong> <code>jyotitarun280@gmail.com</code></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand" style="font-size: 1rem;">
+        <img src="playstore_assets/app_icon_512x512.png" alt="Mobilev" class="brand-icon" style="width: 28px; height: 28px; border-radius: 7px;" />
+        <span>Mobilev &amp; Mobilev TV</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="https://github.com/msmecodex/mobilev" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+      </div>
+      <div>&copy; 2026 Mobilev. Built for local Wi-Fi.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
