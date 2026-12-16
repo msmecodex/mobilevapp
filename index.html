@@ -1,20 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mobilev — Cast Local Videos &amp; Streams to Android TV</title>
-  <meta name="description" content="Lag-free local video casting and remote playback from Mobile or Desktop (Mobilev) to Android TV (Mobilev TV) over your home Wi-Fi — zero cloud uploads, no ads, no accounts." />
+  <meta name="description"
+    content="Lag-free local video casting and remote playback from Mobile or Desktop (Mobilev) to Android TV (Mobilev TV) over your home Wi-Fi — zero cloud uploads, no ads, no accounts." />
   <meta property="og:title" content="Mobilev — Cast Local Videos &amp; Streams to Android TV" />
-  <meta property="og:description" content="Direct LAN HTTP/1.1 byte-range video casting, 6-digit PIN pairing, and full WebSocket remote control over your local Wi-Fi." />
+  <meta property="og:description"
+    content="Direct LAN HTTP/1.1 byte-range video casting, 6-digit PIN pairing, and full WebSocket remote control over your local Wi-Fi." />
   <meta property="og:image" content="playstore_assets/feature_graphic_1024x500.png" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="playstore_assets/app_icon_512x512.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <div class="ambient-bg" aria-hidden="true"></div>
 
@@ -36,12 +42,21 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="https://github.com/msmecodex/mobilev" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        <a href="https://github.com/msmecodex/mobilev" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3" />
+          </svg>
           GitHub
         </a>
         <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
         </button>
       </div>
     </div>
@@ -60,23 +75,32 @@
             Cast Local Videos &amp; Streams to <span class="gradient-text">Android TV</span> with Zero Lag.
           </h1>
           <p class="hero-subtitle">
-            Stream movies, local video files, and HLS/M3U8 playlists directly from your phone or desktop (<strong>Mobilev</strong>) to your TV (<strong>Mobilev TV</strong>) over your home Wi-Fi — no cloud uploads, no compression, no accounts.
+            Stream movies, local video files, and HLS/M3U8 playlists directly from your phone or desktop
+            (<strong>Mobilev</strong>) to your TV (<strong>Mobilev TV</strong>) over your home Wi-Fi — no cloud uploads,
+            no compression, no accounts.
           </p>
           <div class="hero-cta">
             <a href="#how-it-works" class="btn btn-primary">See How It Works</a>
-            <a href="https://github.com/msmecodex/mobilev" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Explore Source Repo</a>
+            <a href="https://github.com/msmecodex/mobilev" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary">Explore Source Repo</a>
           </div>
           <div class="hero-trust">
             <span class="trust-item">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
               6-Digit PIN Pairing
             </span>
             <span class="trust-item">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
               HTTP/1.1 Byte-Range Seeking
             </span>
             <span class="trust-item">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
               No Tracking or Telemetry
             </span>
           </div>
@@ -84,13 +108,22 @@
 
         <div class="hero-visual">
           <div class="showcase-card">
-            <img src="playstore_assets/feature_graphic_1024x500.png" alt="Mobilev casting local videos from phone to Android TV" class="showcase-img" />
+            <img src="playstore_assets/feature_graphic_1024x500.png"
+              alt="Mobilev casting local videos from phone to Android TV" class="showcase-img" />
             <div class="floating-chip top-left">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
               <span>TV PIN: <span class="pin-code">482 915</span></span>
             </div>
             <div class="floating-chip bottom-right">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
               <span>mDNS LAN &bull; Direct 4K Stream</span>
             </div>
           </div>
@@ -126,56 +159,86 @@
         <div class="section-header">
           <span class="section-kicker">Core Capabilities</span>
           <h2 class="section-title">Built for fast, private living-room playback</h2>
-          <p class="section-desc">Everything stays on your local Wi-Fi network — from instant mDNS discovery to lock-screen playback controls.</p>
+          <p class="section-desc">Everything stays on your local Wi-Fi network — from instant mDNS discovery to
+            lock-screen playback controls.</p>
         </div>
 
         <div class="features-grid">
           <article class="feature-card">
             <div class="feature-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <circle cx="12" cy="20" r="1" />
+              </svg>
             </div>
             <h3>Instant mDNS Discovery</h3>
-            <p>Automatically finds Mobilev TV on your Wi-Fi via <code>_mobilev._tcp</code> — no manual IP typing required.</p>
+            <p>Automatically finds Mobilev TV on your Wi-Fi via <code>_mobilev._tcp</code> — no manual IP typing
+              required.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
             </div>
             <h3>6-Digit PIN &amp; Token Auth</h3>
-            <p>Secures pairing with a TV-displayed 6-digit PIN, per-session <code>X-Mobilev-Token</code> headers, and single-sender exclusivity.</p>
+            <p>Secures pairing with a TV-displayed 6-digit PIN, per-session <code>X-Mobilev-Token</code> headers, and
+              single-sender exclusivity.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="5 3 19 12 5 21 5 3" />
+              </svg>
             </div>
             <h3>Byte-Range 4K Streaming</h3>
-            <p>Serves local MP4, MKV, WEBM, and MOV files over HTTP/1.1 byte-range requests for instant scrubbing and smooth HD/4K playback.</p>
+            <p>Serves local MP4, MKV, WEBM, and MOV files over HTTP/1.1 byte-range requests for instant scrubbing and
+              smooth HD/4K playback.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="8" y1="6" x2="21" y2="6" />
+                <line x1="8" y1="12" x2="21" y2="12" />
+                <line x1="8" y1="18" x2="21" y2="18" />
+                <line x1="3" y1="6" x2="3.01" y2="6" />
+                <line x1="3" y1="12" x2="3.01" y2="12" />
+                <line x1="3" y1="18" x2="3.01" y2="18" />
+              </svg>
             </div>
             <h3>M3U / M3U8 &amp; Live Streams</h3>
-            <p>Paste direct HTTP/HTTPS stream URLs or load M3U/M3U8 playlists with category filtering and quick channel switching.</p>
+            <p>Paste direct HTTP/HTTPS stream URLs or load M3U/M3U8 playlists with category filtering and quick channel
+              switching.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3" />
+                <path
+                  d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+              </svg>
             </div>
             <h3>Full Remote &amp; Audio Tracks</h3>
-            <p>Play/pause, ±10s/15s/30s skip, hardware volume keys, Fit/Fill/Zoom resize modes, and multi-lingual audio track switching.</p>
+            <p>Play/pause, ±10s/15s/30s skip, hardware volume keys, Fit/Fill/Zoom resize modes, and multi-lingual audio
+              track switching.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
             </div>
             <h3>Lock-Screen Media Controls</h3>
-            <p>Background foreground service keeps casting alive when your screen locks, with Rewind, Play/Pause, Forward, and Stop in notifications.</p>
+            <p>Background foreground service keeps casting alive when your screen locks, with Rewind, Play/Pause,
+              Forward, and Stop in notifications.</p>
           </article>
         </div>
       </div>
@@ -187,7 +250,8 @@
         <div class="section-header">
           <span class="section-kicker">Two-App Ecosystem</span>
           <h2 class="section-title">Mobilev + Mobilev TV working in sync</h2>
-          <p class="section-desc">A dedicated Flutter sender on your phone or desktop paired with a native Android TV receiver powered by Media3.</p>
+          <p class="section-desc">A dedicated Flutter sender on your phone or desktop paired with a native Android TV
+            receiver powered by Media3.</p>
         </div>
 
         <div class="ecosystem-grid">
@@ -196,19 +260,29 @@
               <h3>Mobilev (Sender)</h3>
               <span class="app-tag">com.mobilev.sender</span>
             </div>
-            <p>Your wireless media library, stream manager, and remote control for Android phones, tablets, and desktop.</p>
+            <p>Your wireless media library, stream manager, and remote control for Android phones, tablets, and desktop.
+            </p>
             <ul class="check-list">
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>Local Media Server:</strong> Streams selected files directly over LAN without copying or re-encoding.</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                <span><strong>Local Media Server:</strong> Streams selected files directly over LAN without copying or
+                  re-encoding.</span>
               </li>
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>WebSocket Remote:</strong> Instant seek, volume, mute, resize mode, and audio track commands.</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                <span><strong>WebSocket Remote:</strong> Instant seek, volume, mute, resize mode, and audio track
+                  commands.</span>
               </li>
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>Playlist Support:</strong> Load M3U/M3U8 playlists with category filtering and stream bookmarks.</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                <span><strong>Playlist Support:</strong> Load M3U/M3U8 playlists with category filtering and stream
+                  bookmarks.</span>
               </li>
             </ul>
             <div class="tv-banner-preview">
@@ -224,12 +298,18 @@
             <p>Hardware-accelerated Android TV &amp; Google TV receiver with full D-pad remote navigation.</p>
             <ul class="check-list">
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>Browse on TV:</strong> View lazy-loaded video grids with HD thumbnails and stream groups on the big screen.</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                <span><strong>Browse on TV:</strong> View lazy-loaded video grids with HD thumbnails and stream groups
+                  on the big screen.</span>
               </li>
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>D-Pad Shortcuts:</strong> Left/Right for ±15s seek, Center for Play/Pause, Menu for resize &amp; audio tracks.</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                <span><strong>D-Pad Shortcuts:</strong> Left/Right for ±15s seek, Center for Play/Pause, Menu for resize
+                  &amp; audio tracks.</span>
               </li>
             </ul>
             <div class="tv-banner-preview">
@@ -253,17 +333,20 @@
           <div class="step-card">
             <div class="step-num">1</div>
             <h3>Open Mobilev TV</h3>
-            <p>Launch Mobilev TV on your Android TV or Google TV. It broadcasts its presence on your local Wi-Fi and shows a 6-digit Pairing PIN.</p>
+            <p>Launch Mobilev TV on your Android TV or Google TV. It broadcasts its presence on your local Wi-Fi and
+              shows a 6-digit Pairing PIN.</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
             <h3>Pair with 6-Digit PIN</h3>
-            <p>Open Mobilev on your phone or desktop on the same Wi-Fi, select your TV, and enter the 6-digit PIN to establish a token-authenticated session.</p>
+            <p>Open Mobilev on your phone or desktop on the same Wi-Fi, select your TV, and enter the 6-digit PIN to
+              establish a token-authenticated session.</p>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
             <h3>Cast &amp; Control</h3>
-            <p>Tap any local video or M3U/M3U8 stream to start playback instantly. Control seeking, volume, aspect ratio, and audio tracks from your phone or TV remote.</p>
+            <p>Tap any local video or M3U/M3U8 stream to start playback instantly. Control seeking, volume, aspect
+              ratio, and audio tracks from your phone or TV remote.</p>
           </div>
         </div>
 
@@ -272,11 +355,14 @@
           <div>
             <span class="section-kicker">Under the Hood</span>
             <h3 style="margin: 4px 0 12px; font-size: 1.45rem;">Inspect how Mobilev connects locally</h3>
-            <p style="color: var(--text-muted); margin: 0 0 20px;">Switch between the stages below to see what happens on your local Wi-Fi network — nothing ever leaves your home router.</p>
+            <p style="color: var(--text-muted); margin: 0 0 20px;">Switch between the stages below to see what happens
+              on your local Wi-Fi network — nothing ever leaves your home router.</p>
             <div class="demo-tabs" role="tablist">
-              <button class="demo-tab active" data-stage="discovery" role="tab" aria-selected="true">1. mDNS Discovery</button>
+              <button class="demo-tab active" data-stage="discovery" role="tab" aria-selected="true">1. mDNS
+                Discovery</button>
               <button class="demo-tab" data-stage="pairing" role="tab" aria-selected="false">2. PIN Pairing</button>
-              <button class="demo-tab" data-stage="streaming" role="tab" aria-selected="false">3. Byte-Range Cast</button>
+              <button class="demo-tab" data-stage="streaming" role="tab" aria-selected="false">3. Byte-Range
+                Cast</button>
             </div>
           </div>
 
@@ -285,7 +371,8 @@
               <span id="demoTitle">mDNS / NSD Service</span>
               <span class="demo-status" id="demoStatus">LAN ACTIVE</span>
             </div>
-            <pre id="demoCode" style="margin:0; font-family: var(--font-mono); font-size: 0.82rem; color: #cbd5e1; white-space: pre-wrap; line-height: 1.55;">Service: _mobilev._tcp.local
+            <pre id="demoCode"
+              style="margin:0; font-family: var(--font-mono); font-size: 0.82rem; color: #cbd5e1; white-space: pre-wrap; line-height: 1.55;">Service: _mobilev._tcp.local
 Host:    LivingRoom-TV.local
 Port:    8080 (HTTP) / 8081 (WS)
 Cloud:   None (0 external requests)</pre>
@@ -306,40 +393,58 @@ Cloud:   None (0 external requests)</pre>
           <div class="faq-item open">
             <button class="faq-q" aria-expanded="true">
               <span>Do my videos ever get uploaded to the cloud?</span>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
             </button>
             <div class="faq-a">
-              <div class="faq-a-inner">Never. Mobilev serves your selected local video files directly from your device to your Android TV over your local Wi-Fi network using HTTP/1.1 byte-range streaming.</div>
+              <div class="faq-a-inner">Never. Mobilev serves your selected local video files directly from your device
+                to your Android TV over your local Wi-Fi network using HTTP/1.1 byte-range streaming.</div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-q" aria-expanded="false">
               <span>Does Mobilev require an account, subscription, or show ads?</span>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
             </button>
             <div class="faq-a">
-              <div class="faq-a-inner">No. Both Mobilev and Mobilev TV are completely free, require zero sign-up or login, and contain no ads, telemetry, or analytics trackers.</div>
+              <div class="faq-a-inner">No. Both Mobilev and Mobilev TV are completely free, require zero sign-up or
+                login, and contain no ads, telemetry, or analytics trackers.</div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-q" aria-expanded="false">
               <span>How is my TV protected from other devices on the same Wi-Fi?</span>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
             </button>
             <div class="faq-a">
-              <div class="faq-a-inner">Mobilev TV displays a 6-digit Pairing PIN on your TV screen. Once paired, requests require a per-session authentication token (<code>X-Mobilev-Token</code>) and enforce single-sender exclusivity.</div>
+              <div class="faq-a-inner">Mobilev TV displays a 6-digit Pairing PIN on your TV screen. Once paired,
+                requests require a per-session authentication token (<code>X-Mobilev-Token</code>) and enforce
+                single-sender exclusivity.</div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-q" aria-expanded="false">
               <span>Can I keep using my phone or lock the screen while casting?</span>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
             </button>
             <div class="faq-a">
-              <div class="faq-a-inner">Yes. Mobilev runs a foreground media playback service with a persistent notification (Rewind, Play/Pause, Forward, Stop) so local streaming continues smoothly even when the screen is locked.</div>
+              <div class="faq-a-inner">Yes. Mobilev runs a foreground media playback service with a persistent
+                notification (Rewind, Play/Pause, Forward, Stop) so local streaming continues smoothly even when the
+                screen is locked.</div>
             </div>
           </div>
         </div>
@@ -352,11 +457,10 @@ Cloud:   None (0 external requests)</pre>
         <div class="cta-banner">
           <div>
             <h2>Ready to cast without the cloud?</h2>
-            <p>Check out the Mobilev monorepo (<code>sender-app</code> &amp; <code>tv-app</code>) on GitHub or review our privacy-first documentation.</p>
           </div>
           <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-            <a href="https://github.com/msmecodex/mobilev" target="_blank" rel="noopener noreferrer" class="btn btn-white">View on GitHub</a>
-            <a href="privacy.html" class="btn btn-secondary" style="border-color: rgba(255,255,255,0.35); color: #fff;">Privacy Policy</a>
+            <a href="privacy.html" class="btn btn-secondary"
+              style="border-color: rgba(255,255,255,0.35); color: #fff;">Privacy Policy</a>
           </div>
         </div>
       </div>
@@ -366,7 +470,8 @@ Cloud:   None (0 external requests)</pre>
   <footer class="footer">
     <div class="container footer-inner">
       <div class="brand" style="font-size: 1rem;">
-        <img src="playstore_assets/app_icon_512x512.png" alt="Mobilev" class="brand-icon" style="width: 28px; height: 28px; border-radius: 7px;" />
+        <img src="playstore_assets/app_icon_512x512.png" alt="Mobilev" class="brand-icon"
+          style="width: 28px; height: 28px; border-radius: 7px;" />
         <span>Mobilev &amp; Mobilev TV</span>
       </div>
       <div class="footer-links">
@@ -374,10 +479,11 @@ Cloud:   None (0 external requests)</pre>
         <a href="terms.html">Terms &amp; Conditions</a>
         <a href="https://github.com/msmecodex/mobilev" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
       </div>
-      <div>&copy; 2026 Mobilev. Built for local Wi-Fi.</div>
+      <div>&copy; 2026 MSMECodex. Built for local Wi-Fi.</div>
     </div>
   </footer>
 
   <script src="script.js"></script>
 </body>
+
 </html>
